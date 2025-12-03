@@ -1,0 +1,25 @@
+{
+  "name": "cv-website",
+  "version": "1.0.0",
+  "description": "cv-website",
+  "keywords": [
+    "cv",
+    "one-page",
+    "website"
+  ],
+  "homepage": "https://github.com/Cesard27/cv-website#readme",
+  "bugs": {
+    "url": "https://github.com/Cesard27/cv-website/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cesard27/cv-website.git"
+  },
+  "license": "MIT",
+  "author": "Cesar Muñoz",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
